@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BetterLife - Digital Learning Platform</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f0f4f8;
+            color: #334155;
+        }
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 0 1.5rem;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container flex justify-between items-center py-4">
+            <a href="#" class="text-2xl font-bold text-sky-600">BetterLife</a>
+            <div class="hidden md:flex space-x-6">
+                <a href="#hero" class="hover:text-sky-600 transition-colors">Home</a>
+                <a href="#outcomes" class="hover:text-sky-600 transition-colors">Outcomes</a>
+                <a href="#team" class="hover:text-sky-600 transition-colors">Team</a>
+                <a href="#auth" class="hover:text-sky-600 transition-colors">Login</a>
+                <a href="#contact" class="hover:text-sky-600 transition-colors">Contact</a>
+            </div>
+            <button id="menu-btn" class="md:hidden text-gray-600 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="md:hidden hidden bg-white shadow-lg pb-4">
+            <a href="#hero" class="block py-2 px-6 hover:bg-gray-100 transition-colors">Home</a>
+            <a href="#outcomes" class="block py-2 px-6 hover:bg-gray-100 transition-colors">Outcomes</a>
+            <a href="#team" class="block py-2 px-6 hover:bg-gray-100 transition-colors">Team</a>
+            <a href="#auth" class="block py-2 px-6 hover:bg-gray-100 transition-colors">Login</a>
+            <a href="#contact" class="block py-2 px-6 hover:bg-gray-100 transition-colors">Contact</a>
+        </div>
+    </nav>
+
+    <section id="hero" class="bg-gradient-to-r from-sky-500 to-indigo-600 text-white py-20 md:py-32 flex items-center justify-center text-center">
+        <div class="container">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-4 animate-fade-in-up">BetterLife - Digital Learning Platform</h1>
+            <p class="text-lg md:text-xl font-light mb-8 max-w-2xl mx-auto animate-fade-in-up delay-200">
+                Bridging the education gap in rural areas by providing accessible and high-quality digital learning resources.
+            </p>
+            <a href="#auth" class="bg-white text-sky-600 font-semibold py-3 px-8 rounded-full shadow-lg hover:bg-gray-200 transition-colors duration-300 transform hover:scale-105 animate-fade-in-up delay-400">
+                Get Started
+            </a>
+        </div>
+    </section>
+
+    <section id="outcomes" class="py-16 md:py-24 bg-white">
+        <div class="container text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-12 text-sky-600">Expected Outcomes</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <h3 class="text-xl font-semibold mb-2">Mobile & Web App</h3>
+                    <p class="text-gray-600">A mobile and web-based digital learning app with a chatbot that works both offline and online.</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <h3 class="text-xl font-semibold mb-2">Interactive Lessons</h3>
+                    <p class="text-gray-600">Interactive lessons with demo videos and YouTube links for classes 1-10 in local languages like Hindi and English.</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <h3 class="text-xl font-semibold mb-2">Digital Literacy</h3>
+                    <p class="text-gray-600">Digital literacy modules specifically tailored to the needs of rural students.</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <h3 class="text-xl font-semibold mb-2">Teacher Dashboards</h3>
+                    <p class="text-gray-600">Dedicated dashboards for teachers to effectively track and monitor student progress.</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <h3 class="text-xl font-semibold mb-2">Low-End Device Optimization</h3>
+                    <p class="text-gray-600">The platform is optimized to function smoothly on low-end devices and under poor connectivity conditions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="team" class="py-16 md:py-24 bg-gray-100">
+        <div class="container text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-12 text-sky-600">Our Professional Team</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-lg shadow-lg p-6 flex flex-col items-center text-center hover:shadow-xl transition-shadow duration-300">
+                    <div class="w-24 h-24 bg-gray-200 rounded-full mb-4 flex items-center justify-center text-gray-500 font-bold text-lg">SA</div>
+                    <h3 class="text-xl font-bold">Sk. Alfhi</h3>
+                    <p class="text-sky-600 font-medium">Team Lead & App Builder</p>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg p-6 flex flex-col items-center text-center hover:shadow-xl transition-shadow duration-300">
+                    <div class="w-24 h-24 bg-gray-200 rounded-full mb-4 flex items-center justify-center text-gray-500 font-bold text-lg">YA</div>
+                    <h3 class="text-xl font-bold">Y. Anand</h3>
+                    <p class="text-sky-600 font-medium">Web Developer</p>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg p-6 flex flex-col items-center text-center hover:shadow-xl transition-shadow duration-300">
+                    <div class="w-24 h-24 bg-gray-200 rounded-full mb-4 flex items-center justify-center text-gray-500 font-bold text-lg">PS</div>
+                    <h3 class="text-xl font-bold">P. Sunny</h3>
+                    <p class="text-sky-600 font-medium">Tester</p>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg p-6 flex flex-col items-center text-center hover:shadow-xl transition-shadow duration-300">
+                    <div class="w-24 h-24 bg-gray-200 rounded-full mb-4 flex items-center justify-center text-gray-500 font-bold text-lg">SR</div>
+                    <h3 class="text-xl font-bold">Sk. Rabbani</h3>
+                    <p class="text-sky-600 font-medium">Web Developer & Designer</p>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg p-6 flex flex-col items-center text-center hover:shadow-xl transition-shadow duration-300">
+                    <div class="w-24 h-24 bg-gray-200 rounded-full mb-4 flex items-center justify-center text-gray-500 font-bold text-lg">PH</div>
+                    <h3 class="text-xl font-bold">P. Hema</h3>
+                    <p class="text-sky-600 font-medium">Tester, Planner & Documentation Maker</p>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg p-6 flex flex-col items-center text-center hover:shadow-xl transition-shadow duration-300">
+                    <div class="w-24 h-24 bg-gray-200 rounded-full mb-4 flex items-center justify-center text-gray-500 font-bold text-lg">VS</div>
+                    <h3 class="text-xl font-bold">V. Saradha</h3>
+                    <p class="text-sky-600 font-medium">Designer & Planner</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="auth" class="py-16 md:py-24 bg-white">
+        <div class="container flex flex-col items-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-8 text-sky-600">Access Your BetterLife Account</h2>
+            <div class="flex flex-col md:flex-row space-y-8 md:space-y-0 md:space-x-12">
+                <div class="w-full md:w-1/2 p-8 bg-gray-50 rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-bold mb-6 text-center text-gray-700">Login</h3>
+                    <div class="flex mb-6 space-x-4">
+                        <button class="flex-1 py-2 px-4 rounded-lg bg-sky-500 text-white font-semibold hover:bg-sky-600 transition-colors">Student Login</button>
+                        <button class="flex-1 py-2 px-4 rounded-lg bg-indigo-500 text-white font-semibold hover:bg-indigo-600 transition-colors">Teacher Login</button>
+                    </div>
+                    <form>
+                        <div class="mb-4">
+                            <label for="login-email" class="block text-gray-600 font-medium mb-1">Email</label>
+                            <input type="email" id="login-email" class="w-full p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-sky-500" placeholder="yourname@example.com">
+                        </div>
+                        <div class="mb-4">
+                            <label for="login-password" class="block text-gray-600 font-medium mb-1">Password</label>
+                            <input type="password" id="login-password" class="w-full p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-sky-500" placeholder="********">
+                        </div>
+                        <button type="submit" class="w-full py-2 bg-sky-600 text-white font-semibold rounded-md hover:bg-sky-700 transition-colors">Log In</button>
+                    </form>
+                </div>
+                
+                <div class="w-full md:w-1/2 p-8 bg-gray-50 rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-bold mb-6 text-center text-gray-700">Signup</h3>
+                    <form>
+                        <div class="mb-4">
+                            <label for="signup-name" class="block text-gray-600 font-medium mb-1">Full Name</label>
+                            <input type="text" id="signup-name" class="w-full p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500" placeholder="John Doe">
+                        </div>
+                        <div class="mb-4">
+                            <label for="signup-email" class="block text-gray-600 font-medium mb-1">Email</label>
+                            <input type="email" id="signup-email" class="w-full p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500" placeholder="yourname@example.com">
+                        </div>
+                        <div class="mb-6">
+                            <label for="signup-password" class="block text-gray-600 font-medium mb-1">Password</label>
+                            <input type="password" id="signup-password" class="w-full p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500" placeholder="********">
+                        </div>
+                        <button type="submit" class="w-full py-2 bg-indigo-600 text-white font-semibold rounded-md hover:bg-indigo-700 transition-colors">Sign Up</button>
+                    </form>
+                    <div class="flex items-center justify-center my-4">
+                        <hr class="flex-grow border-gray-300">
+                        <span class="mx-2 text-gray-500 text-sm">or</span>
+                        <hr class="flex-grow border-gray-300">
+                    </div>
+                    <button class="w-full py-2 bg-white border border-gray-300 text-gray-700 font-semibold rounded-md flex items-center justify-center hover:bg-gray-100 transition-colors">
+                        <svg class="w-5 h-5 mr-2" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12.0001 4.75C14.0001 4.75 15.6876 5.4525 16.9601 6.6475L18.6651 4.975C16.7326 3.1675 14.4351 2.25 12.0001 2.25C9.07264 2.25 6.55139 3.655 4.96514 5.86L6.75514 7.23C7.57514 6.06 9.38764 4.75 12.0001 4.75V4.75ZM12.0001 19.25C14.4351 19.25 16.7326 18.3325 18.6651 16.525L16.9601 14.8525C15.6876 16.0475 14.0001 16.75 12.0001 16.75C9.38764 16.75 7.57514 15.44 6.75514 14.27L4.96514 15.64C6.55139 17.845 9.07264 19.25 12.0001 19.25ZM20.4091 10.63H20.4285L20.4351 10.65C20.6726 10.15 20.8176 9.61 20.8176 9.0025C20.8176 8.395 20.6726 7.855 20.4351 7.355C19.8651 7.025 19.2276 6.845 18.5526 6.845C17.8776 6.845 17.2401 7.025 16.6701 7.355C16.4326 7.855 16.2876 8.395 16.2876 9.0025C16.2876 9.61 16.4326 10.15 16.6701 10.65L16.6901 10.67H16.71L16.7551 10.67C16.6751 10.985 16.5926 11.2975 16.5051 11.605C16.4176 11.9125 16.3226 12.21 16.2201 12.4975C16.1176 12.785 16.0026 13.06 15.8751 13.3225C15.7476 13.585 15.6176 13.8325 15.4851 14.065L15.3526 14.285L15.2201 14.4925C15.0876 14.71 14.9576 14.91 14.8251 15.1125L14.7101 15.295C14.5951 15.4775 14.4826 15.65 14.3651 15.815L14.2526 15.975C14.1401 16.14 14.0251 16.2975 13.9101 16.4475L13.7951 16.5875L13.6801 16.725C13.5651 16.8625 13.4476 16.995 13.3301 17.12L13.2126 17.24C13.0951 17.3625 12.9801 17.475 12.8626 17.585L12.7476 17.69L12.6326 17.7925C12.5176 17.8925 12.4026 17.99 12.2876 18.08L12.1701 18.175C12.0551 18.2675 11.9401 18.355 11.8251 18.435L11.7101 18.515L11.5951 18.5875C11.4801 18.66 11.3651 18.725 11.2476 18.7825L11.1301 18.835C11.0151 18.8875 10.9001 18.935 10.7851 18.9775L10.6701 19.015L10.5551 19.05C10.4401 19.085 10.3251 19.115 10.2101 19.14L10.0951 19.16C9.98014 19.18 9.86514 19.195 9.75014 19.205L9.63514 19.2125C9.52014 19.2225 9.40514 19.2275 9.29014 19.23L9.17514 19.2325C9.06014 19.2325 8.94514 19.2325 8.83014 19.2325L8.71514 19.2325L8.60014 19.2325C8.48514 19.2325 8.37014 19.2325 8.25514 19.2325L8.14014 19.2325L8.02514 19.2325C7.91014 19.2325 7.79514 19.2325 7.68014 19.2325L7.56514 19.2325L7.45014 19.2325C7.33514 19.2325 7.22014 19.2325 7.10514 19.2325L6.99014 19.2325L6.87514 19.2325C6.76014 19.2325 6.64514 19.2325 6.53014 19.2325L6.41514 19.2325L6.30014 19.2325C6.18514 19.2325 6.07014 19.2325 5.95514 19.2325L5.84014 19.2325L5.72514 19.2325C5.61014 19.2325 5.49514 19.2325 5.38014 19.2325L5.26514 19.2325L5.15014 19.2325C5.03514 19.2325 4.92014 19.2325 4.80514 19.2325L4.69014 19.2325L4.57514 19.2325C4.46014 19.2325 4.34514 19.2325 4.23014 19.2325L4.11514 19.2325L4.00014 19.2325C3.88514 19.2325 3.77014 19.2325 3.65514 19.2325L3.54014 19.2325L3.42514 19.2325C3.31014 19.2325 3.19514 19.2325 3.08014 19.2325L2.96514 19.2325L2.85014 19.2325C2.73514 19.2325 2.62014 19.2325 2.50514 19.2325L2.39014 19.2325L2.27514 19.2325C2.16014 19.2325 2.04514 19.2325 1.93014 19.2325L1.81514 19.2325L1.70014 19.2325C1.58514 19.2325 1.47014 19.2325 1.35514 19.2325L1.24014 19.2325L1.12514 19.2325C1.01014 19.2325 0.895141 19.2325 0.780141 19.2325L0.665141 19.2325L0.550141 19.2325C0.435141 19.2325 0.320141 19.2325 0.205141 19.2325L0.090141 19.2325L0.000141016 19.2325C-0.079859 19.2325 -0.169859 19.2325 -0.259859 19.2325L-0.349859 19.2325C-0.439859 19.2325 -0.529859 19.2325 -0.619859 19.2325L-0.709859 19.2325C-0.799859 19.2325 -0.889859 19.2325 -0.979859 19.2325L-1.06986 19.2325C-1.15986 19.2325 -1.24986 19.2325 -1.33986 19.2325L-1.42986 19.2325C-1.51986 19.2325 -1.60986 19.2325 -1.69986 19.2325L-1.78986 19.2325C-1.87986 19.2325 -1.96986 19.2325 -2.05986 19.2325L-2.14986 19.2325C-2.23986 19.2325 -2.32986 19.2325 -2.41986 19.2325L-2.50986 19.2325C-2.59986 19.2325 -2.68986 19.2325 -2.77986 19.2325L-2.86986 19.2325C-2.95986 19.2325 -3.04986 19.2325 -3.13986 19.2325L-3.22986 19.2325C-3.31986 19.2325 -3.40986 19.2325 -3.49986 19.2325L-3.58986 19.2325C-3.67986 19.2325 -3.76986 19.2325 -3.85986 19.2325L-3.94986 19.2325C-4.03986 19.2325 -4.12986 19.2325 -4.21986 19.2325L-4.30986 19.2325C-4.39986 19.2325 -4.48986 19.2325 -4.57986 19.2325L-4.66986 19.2325C-4.75986 19.2325 -4.84986 19.2325 -4.93986 19.2325L-5.02986 19.2325C-5.11986 19.2325 -5.20986 19.2325 -5.29986 19.2325L-5.38986 19.2325C-5.47986 19.2325 -5.56986 19.2325 -5.65986 19.2325L-5.74986 19.2325C-5.83986 19.2325 -5.92986 19.2325 -6.01986 19.2325L-6.10986 19.2325C-6.19986 19.2325 -6.28986 19.2325 -6.37986 19.2325L-6.46986 19.2325C-6.55986 19.2325 -6.64986 19.2325 -6.73986 19.2325L-6.82986 19.2325C-6.91986 19.2325 -7.00986 19.2325 -7.09986 19.2325L-7.18986 19.2325C-7.27986 19.2325 -7.36986 19.2325 -7.45986 19.2325L-7.54986 19.2325C-7.63986 19.2325 -7.72986 19.2325 -7.81986 19.2325L-7.90986 19.2325C-7.99986 19.2325 -8.08986 19.2325 -8.17986 19.2325L-8.26986 19.2325C-8.35986 19.2325 -8.44986 19.2325 -8.53986 19.2325L-8.62986 19.2325C-8.71986 19.2325 -8.80986 19.2325 -8.89986 19.2325L-8.98986 19.2325C-9.07986 19.2325 -9.16986 19.2325 -9.25986 19.2325L-9.34986 19.2325C-9.43986 19.2325 -9.52986 19.2325 -9.61986 19.2325L-9.70986 19.2325C-9.79986 19.2325 -9.88986 19.2325 -9.97986 19.2325L-10.0699 19.2325C-10.1599 19.2325 -10.2499 19.2325 -10.3399 19.2325L-10.4299 19.2325C-10.5199 19.2325 -10.6099 19.2325 -10.6999 19.2325L-10.7899 19.2325C-10.8799 19.2325 -10.9699 19.2325 -11.0599 19.2325L-11.1499 19.2325C-11.2399 19.2325 -11.3299 19.2325 -11.4199 19.2325L-11.5099 19.2325C-11.5999 19.2325 -11.6899 19.2325 -11.7799 19.2325L-11.8699 19.2325C-11.9599 19.2325 -12.0499 19.2325 -12.1399 19.2325L-12.2299 19.2325C-12.3199 19.2325 -12.4099 19.2325 -12.4999 19.2325L-12.5899 19.2325C-12.6799 19.2325 -12.7699 19.2325 -12.8599 19.2325L-12.9499 19.2325C-13.0399 19.2325 -13.1299 19.2325 -13.2199 19.2325L-13.3099 19.2325C-13.3999 19.2325 -13.4899 19.2325 -13.5799 19.2325L-13.6699 19.2325C-13.7599 19.2325 -13.8499 19.2325 -13.9399 19.2325L-14.0299 19.2325C-14.1199 19.2325 -14.2099 19.2325 -14.2999 19.2325L-14.3899 19.2325C-14.4799 19.2325 -14.5699 19.2325 -14.6599 19.2325L-14.7499 19.2325C-14.8399 19.2325 -14.9299 19.2325 -15.0199 19.2325L-15.1099 19.2325C-15.1999 19.2325 -15.2899 19.2325 -15.3799 19.2325L-15.4699 19.2325C-15.5599 19.2325 -15.6499 19.2325 -15.7399 19.2325L-15.8299 19.2325C-15.9199 19.2325 -16.0099 19.2325 -16.0999 19.2325L-16.1899 19.2325C-16.2799 19.2325 -16.3699 19.2325 -16.4599 19.2325L-16.5499 19.2325C-16.6399 19.2325 -16.7299 19.2325 -16.8199 19.2325L-16.9099 19.2325C-16.9999 19.2325 -17.0899 19.2325 -17.1799 19.2325L-17.2699 19.2325C-17.3599 19.2325 -17.4499 19.2325 -17.5399 19.2325L-17.6299 19.2325C-17.7199 19.2325 -17.8099 19.2325 -17.8999 19.2325L-17.9899 19.2325C-18.0799 19.2325 -18.1699 19.2325 -18.2599 19.2325L-18.3499 19.2325C-18.4399 19.2325 -18.5299 19.2325 -18.6199 19.2325L-18.7099 19.2325C-18.7999 19.2325 -18.8899 19.2325 -18.9799 19.2325L-19.0699 19.2325C-19.1599 19.2325 -19.2499 19.2325 -19.3399 19.2325L-19.4299 19.2325C-19.5199 19.2325 -19.6099 19.2325 -19.6999 19.2325L-19.7899 19.2325C-19.8799 19.2325 -19.9699 19.2325 -20.0599 19.2325L-20.1499 19.2325C-20.2399 19.2325 -20.3299 19.2325 -20.4199 19.2325L-20.5099 19.2325C-20.5999 19.2325 -20.6899 19.2325 -20.7799 19.2325L-20.8699 19.2325C-20.9599 19.2325 -21.0499 19.2325 -21.1399 19.2325L-21.2299 19.2325C-21.3199 19.2325 -21.4099 19.2325 -21.4999 19.2325L-21.5899 19.2325C-21.6799 19.2325 -21.7699 19.2325 -21.8599 19.2325L-21.9499 19.2325C-22.0399 19.2325 -22.1299 19.2325 -22.2199 19.2325L-22.3099 19.2325C-22.3999 19.2325 -22.4899 19.2325 -22.5799 19.2325L-22.6699 19.2325C-22.7599 19.2325 -22.8499 19.2325 -22.9399 19.2325L-23.0299 19.2325C-23.1199 19.2325 -23.2099 19.2325 -23.2999 19.2325L-23.3899 19.2325C-23.4799 19.2325 -23.5699 19.2325 -23.6599 19.2325L-23.7499 19.2325C-23.8399 19.2325 -23.9299 19.2325 -24.0199 19.2325L-24.1099 19.2325C-24.1999 19.2325 -24.2899 19.2325 -24.3799 19.2325L-24.4699 19.2325C-24.5599 19.2325 -24.6499 19.2325 -24.7399 19.2325L-24.8299 19.2325C-24.9199 19.2325 -25.0099 19.2325 -25.0999 19.2325L-25.1899 19.2325C-25.2799 19.2325 -25.3699 19.2325 -25.4599 19.2325L-25.5499 19.2325C-25.6399 19.2325 -25.7299 19.2325 -25.8199 19.2325L-25.9099 19.2325C-25.9999 19.2325 -26.0899 19.2325 -26.1799 19.2325L-26.2699 19.2325C-26.3599 19.2325 -26.4499 19.2325 -26.5399 19.2325L-26.6299 19.2325C-26.7199 19.2325 -26.8099 19.2325 -26.8999 19.2325L-26.9899 19.2325C-27.0799 19.2325 -27.1699 19.2325 -27.2599 19.2325L-27.3499 19.2325C-27.4399 19.2325 -27.5299 19.2325 -27.6199 19.2325L-27.7099 19.2325C-27.7999 19.2325 -27.8899 19.2325 -27.9799 19.2325L-28.0699 19.2325C-28.1599 19.2325 -28.2499 19.2325 -28.3399 19.2325L-28.4299 19.2325C-28.5199 19.2325 -28.6099 19.2325 -28.6999 19.2325L-28.7899 19.2325C-28.8799 19.2325 -28.9699 19.2325 -29.0599 19.2325L-29.1499 19.2325C-29.2399 19.2325 -29.3299 19.2325 -29.4199 19.2325L-29.5099 19.2325C-29.5999 19.2325 -29.6899 19.2325 -29.7799 19.2325L-29.8699 19.2325C-29.9599 19.2325 -30.0499 19.2325 -30.1399 19.2325L-30.2299 19.2325C-30.3199 19.2325 -30.4099 19.2325 -30.4999 19.2325L-30.5899 19.2325C-30.6799 19.2325 -30.7699 19.2325 -30.8599 19.2325L-30.9499 19.2325C-31.0399 19.2325 -31.1299 19.2325 -31.2199 19.2325L-31.3099 19.2325C-31.3999 19.2325 -31.4899 19.2325 -31.5799 19.2325L-31.6699 19.2325C-31.7599 19.2325 -31.8499 19.2325 -31.9399 19.2325L-32.0299 19.2325C-32.1199 19.2325 -32.2099 19.2325 -32.2999 19.2325L-32.3899 19.2325C-32.4799 19.2325 -32.5699 19.2325 -32.6599 19.2325L-32.7499 19.2325C-32.8399 19.2325 -32.9299 19.2325 -33.0199 19.2325L-33.1099 19.2325C-33.1999 19.2325 -33.2899 19.2325 -33.3799 19.2325L-33.4699 19.2325C-33.5599 19.2325 -33.6499 19.2325 -33.7399 19.2325L-33.8299 19.2325C-33.9199 19.2325 -34.0099 19.2325 -34.0999 19.2325L-34.1899 19.2325C-34.2799 19.2325 -34.3699 19.2325 -34.4599 19.2325L-34.5499 19.2325C-34.6399 19.2325 -34.7299 19.2325 -34.8199 19.2325L-34.9099 19.2325C-34.9999 19.2325 -35.0899 19.2325 -35.1799 19.2325L-35.2699 19.2325C-35.3599 19.2325 -35.4499 19.2325 -35.5399 19.2325L-35.6299 19.2325C-35.7199 19.2325 -35.8099 19.2325 -35.8999 19.2325L-35.9899 19.2325C-36.0799 19.2325 -36.1699 19.2325 -36.2599 19.2325L-36.3499 19.2325C-36.4399 19.2325 -36.5299 19.2325 -36.6199 19.2325L-36.7099 19.2325C-36.7999 19.2325 -36.8899 19.2325 -36.9799 19.2325L-37.0699 19.2325C-37.1599 19.2325 -37.2499 19.2325 -37.3399 19.2325L-37.4299 19.2325C-37.5199 19.2325 -37.6099 19.2325 -37.6999 19.2325L-37.7899 19.2325C-37.8799 19.2325 -37.9699 19.2325 -38.0599 19.2325L-38.1499 19.2325C-38.2399 19.2325 -38.3299 19.2325 -38.4199 19.2325L-38.5099 19.2325C-38.5999 19.2325 -38.6899 19.2325 -38.7799 19.2325L-38.8699 19.2325C-38.9599 19.2325 -39.0499 19.2325 -39.1399 19.2325L-39.2299 19.2325C-39.3199 19.2325 -39.4099 19.2325 -39.4999 19.2325L-39.5899 19.2325C-39.6799 19.2325 -39.7699 19.2325 -39.8599 19.2325L-39.9499 19.2325C-40.0399 19.2325 -40.1299 19.2325 -40.2199 19.2325L-40.3099 19.2325C-40.3999 19.2325 -40.4899 19.2325 -40.5799 19.2325L-40.6699 19.2325C-40.7599 19.2325 -40.8499 19.2325 -40.9399 19.2325L-41.0299 19.2325C-41.1199 19.2325 -41.2099 19.2325 -41.2999 19.2325L-41.3899 19.2325C-41.4799 19.2325 -41.5699 19.2325 -41.6599 19.2325L-41.7499 19.2325C-41.8399 19.2325 -41.9299 19.2325 -42.0199 19.2325L-42.1099 19.2325C-42.1999 19.2325 -42.2899 19.2325 -42.3799 19.2325L-42.4699 19.2325C-42.5599 19.2325 -42.6499 19.2325 -42.7399 19.2325L-42.8299 19.2325C-42.9199 19.2325 -43.0099 19.2325 -43.0999 19.2325L-43.18
